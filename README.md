@@ -1,4 +1,4 @@
-# 🌍 Global Military Power Analysis 🌍 
+<h1 align="center">🌍 Global Military Power Analysis 🌍</h1>
 
 <p align="center">
   <b>Explore. Compare. Analyze Global Military Strength.</b>
