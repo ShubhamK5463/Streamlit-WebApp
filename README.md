@@ -5,7 +5,8 @@
 </p>
 
 <p align="center">
-  A Python-based interactive web application that allows users to compare the military strength of countries using real-time data scraped from Global Firepower.
+  A Python-based interactive web application that allows users to compare the military strength of countries using real-time data scraped from
+  <a href="https://www.globalfirepower.com/" target="_blank">Global Firepower</a>.
 </p>
 
 ---
