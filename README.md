@@ -1,4 +1,4 @@
-# Global Military Power Analysis
+# 🌍 Global Military Power Analysis 🌍 
 
 <p align="center">
   <b>Explore. Compare. Analyze Global Military Strength.</b>
@@ -9,7 +9,7 @@
 </p>
 
 ---
-## Features
+## ✨ Features
 
 - **Country Selection:** Select multiple countries for comparison.
 - **Custom Metrics:** Choose specific military parameters to analyze.
@@ -21,7 +21,15 @@
 
 ---
 
-## Available Metrics
+## 🖥️ Application Preview
+
+<p align="center">
+  <img src="output.png" width="85%" alt="Application Homepage">
+</p>
+
+---
+
+## 📊 Available Metrics
 
 The application supports the following military parameters:
 
@@ -38,7 +46,7 @@ The application supports the following military parameters:
 | External Debt | Country's external debt |
 
 ---
-## Tech Stack
+## 🛠️ Tech Stack
 
 | Category | Technologies |
 |---|---|
@@ -52,15 +60,7 @@ The application supports the following military parameters:
 
 ---
 
-## Application Preview
-
-<p align="center">
-  <img src="output.png" width="85%" alt="Application Homepage">
-</p>
-
----
-
-## Getting Started
+## ⚙️ Getting Started
 
 ```bash
 git clone https://github.com/<your-username>/Global-Military-Power-Analysis.git
@@ -73,7 +73,7 @@ The app opens at http://localhost:8501.
 
 ---
 
-## Project Structure
+## ⚙️ Project Structure
 
 ```
 .
@@ -85,14 +85,14 @@ The app opens at http://localhost:8501.
 ```
 ---
 
-## Limitations
+## ⚠️ Limitations
 
 - The scraper depends on Global Firepower's page layout. If the site changes or blocks requests, the country list or values may come back empty.
 - Data is not cached, so each table generation makes one request per selected country.
 
 ---
 
-## Conclusion
+## 🎯 Conclusion
 
 Global Military Power Analysis provides an interactive way to explore and compare military capabilities across countries. It combines web scraping, data processing, and Streamlit to turn publicly available military statistics into meaningful comparisons.
 
