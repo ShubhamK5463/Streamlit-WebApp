@@ -1,25 +1,66 @@
 # Global Military Power Analysis
 
-A Streamlit web app that compares the military strength of countries side by side, using data scraped live from [Global Firepower](https://www.globalfirepower.com/).
+<p align="center">
+  <b>Explore. Compare. Analyze Global Military Strength.</b>
+</p>
 
+<p align="center">
+  A Python-based interactive web application that allows users to compare the military strength of countries using real-time data scraped from Global Firepower.
+</p>
+
+---
 ## Features
 
-- Select any number of countries and metrics
-- Fetches current figures from Global Firepower when you click **Generate Table**
-- Displays a comparison table in a custom military-themed UI
-- Exports the results as CSV
+- **Country Selection:** Select multiple countries for comparison.
+- **Custom Metrics:** Choose specific military parameters to analyze.
+- **Live Data Fetching:** Scrapes the latest available figures from Global Firepower when generating a comparison.
+- **Military Statistics:** Compare defence budgets, manpower, aircraft, tanks, naval assets, and more.
+- **Comparison Table:** View selected country statistics in an organized table.
+- **CSV Export:** Download comparison results for further analysis.
+- **Custom UI:** Military-themed interface with background visuals, animations, and interactive elements.
 
-## Metrics
+---
 
-Power Index, Defense Budget, GDP (PPP), Total Manpower, Active Personnel, Total Aircraft, Naval Assets, Tanks, External Debt
+## Available Metrics
 
+The application supports the following military parameters:
+
+| Metric | Description |
+|---|---|
+| Power Index | Military strength index |
+| Defense Budget | National defence expenditure |
+| GDP (PPP) | Gross Domestic Product (Purchasing Power Parity) |
+| Total Manpower | Available military manpower |
+| Active Personnel | Active military personnel |
+| Total Aircraft | Total military aircraft |
+| Naval Assets | Total naval assets |
+| Tanks | Total military tanks |
+| External Debt | Country's external debt |
+
+---
 ## Tech Stack
 
-Python, Streamlit, Requests, BeautifulSoup, pandas
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Web Framework | Streamlit |
+| Web Scraping | BeautifulSoup |
+| HTTP Requests | Requests |
+| Data Processing | Pandas |
+| Frontend Styling | HTML, CSS |
+| Data Export | CSV |
+
+---
+
+## Application Preview
+
+<p align="center">
+  <img src="output.png" width="85%" alt="Application Homepage">
+</p>
+
+---
 
 ## Getting Started
-
-You need Python 3 and an internet connection.
 
 ```bash
 git clone https://github.com/<your-username>/Global-Military-Power-Analysis.git
@@ -28,7 +69,9 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The app opens at http://localhost:8501. Run the command from the project folder, because the images are loaded by relative path.
+The app opens at http://localhost:8501. 
+
+---
 
 ## Project Structure
 
@@ -40,12 +83,21 @@ The app opens at http://localhost:8501. Run the command from the project folder,
 ├── requirements.txt   # Python dependencies
 └── .gitignore
 ```
+---
 
 ## Limitations
 
 - The scraper depends on Global Firepower's page layout. If the site changes or blocks requests, the country list or values may come back empty.
 - Data is not cached, so each table generation makes one request per selected country.
 
-## Disclaimer
+---
 
-This project is for educational purposes. It is not affiliated with Global Firepower. The data belongs to its source, so check the site's terms before reusing it.
+## Conclusion
+
+Global Military Power Analysis provides an interactive way to explore and compare military capabilities across countries. It combines web scraping, data processing, and Streamlit to turn publicly available military statistics into meaningful comparisons.
+
+---
+
+<p align="center">
+  <i>Explore Global Defence Capabilities Through Data.</i>
+</p>
